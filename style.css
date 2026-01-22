@@ -1,0 +1,441 @@
+:root {
+    --goldenrod: goldenrod;
+    --
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    border: 0.5px solid gray;
+    height: 50px;
+    border-radius: 10px;
+    margin-top: 20px;
+    width: 86.6%;
+    margin-left: 3%;
+}
+/* Hover effect */
+.navbar:hover {
+    transform: scale(1.03); /* Slight zoom out */
+    box-shadow: 0 4px 15px --goldenrod; /* Soft shadow */
+}
+
+
+.brand {
+    color: var(--goldenrod); 
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-left: 40px;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 30px;
+}
+
+.nav-links li {
+    margin-right: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 15px;
+    font-weight: 500;
+    
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+.btn-started {
+    background-color: var(--goldenrod); 
+    color: #ffffff;
+    padding: 10px 22px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.btn-started:hover {
+    opacity: 0.9;
+}
+
+.navbar {
+    transition: all 0.4s ease;
+}
+
+.navbar:hover {
+    background-color: #000000; 
+    box-shadow: 1px 1px 20px var(--goldenrod); 
+    border: 2px solid var(--goldenrod);
+}
+
+.navbar:hover .brand {
+    color: #ffffff;
+}
+
+.navbar:hover .nav-links a {
+    color: #ffffff;
+}
+
+.navbar:hover .nav-links a:hover {
+    color: var(--goldenrod);
+}
+
+.navbar:hover .btn-started {
+    background-color: var(--goldenrod);
+    box-shadow: 0 0 12px var(--goldenrod);
+}
+
+
+
+
+
+
+
+
+.container {
+    display: flex;
+    height: 100vh;
+    margin-top: 30px;
+    border: 0.5px solid gray;
+    margin-left: 40px;
+    margin-right: 50px;
+    border-radius: 10px;
+    
+}
+
+
+.left {
+    width: 30%;
+    padding: 80px;
+    /* background-color: #ffffff; */
+}
+
+.left h1 {
+    font-size: 40px;
+    margin-top: 100px;
+    
+}
+
+.left h3 {
+    color: goldenrod;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+.right {
+    width: 60%;
+    color: gold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.right p {
+    font-size: 22px;
+    letter-spacing: 1px;
+    background-color: #000000;
+    border-radius: 10px;
+    width: 230px;
+   padding-left: 10px;
+   padding-bottom: 10px;
+    padding-top: 10px;
+
+}
+
+.right img {
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    display: none;
+}
+
+
+#sliderImage {
+    
+    object-fit: cover;
+    transition: transform 0.5s ease, box-shadow 0.4s ease;
+    border-radius: 10px;
+
+}
+
+
+ #sliderImage:hover {
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 1px 1px 20px 5px goldenrod; 
+    z-index: 10; 
+    
+} 
+
+
+
+
+.container:hover {
+    transform: scale(1.03);          
+    background-color: black;        
+    box-shadow: 1px 1px 50px 1px var(--goldenrod); 
+}
+
+.container:hover .left h1,
+.container:hover .left h3 {
+    color: var(--goldenrod);   
+}
+
+.container:hover .left p {
+    color: #ffffff;   
+}
+
+
+
+
+
+
+
+
+
+
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+.card {
+    width: 180px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: bold; 
+    transition: transform 0.5s ease, background-color 0.5s ease, box-shadow 0.5s ease;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card .img-container {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+
+.card:hover {
+    transform: scale(1.1); 
+    background-color: #000000;
+    box-shadow: 0 10px 40px var(--goldenrod);
+}
+
+/* Text normal + hover styles */
+.card p {
+    margin-top: 10px;
+    color: black;
+    transition: color 0.5s ease, text-shadow 0.5s ease;
+}
+
+.card:hover p {
+    color: var(--goldenrod); 
+    text-shadow: 0 0 10px var(--goldenrod); 
+    
+}
+
+
+.card:hover img {
+    transform: scale(1.15); 
+}
+
+
+
+.gallery {
+    margin: 50px;
+    border: 0.5px solid gray;
+    border-radius: 10px;
+}
+.gallery:hover {
+    border: 2px solid var(--goldenrod);
+    background: #000;
+    box-shadow: 1px 1px 20px 3px var(--goldenrod);
+}
+.gallery:hover .card p {
+    color: var(--goldenrod);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.accordion-container {
+    width: 80%;
+    margin: 50px auto;
+}
+
+
+.accordion {
+    margin-bottom: 20px; }
+
+
+.accordion-header {
+    background-color: var(--goldenrod);
+    color: black;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.4s ease;
+}
+
+.accordion {
+    margin-bottom: 40px; 
+}
+
+
+.accordion-header .icon {
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+    transition: color 0.4s ease;
+}
+
+
+.accordion-header:hover {
+    background-color: black;
+    color: var(--goldenrod);
+    
+}
+
+.accordion-header:hover .icon {
+    color: var(--goldenrod);
+}
+
+.accordion-body {
+    background-color: #000;
+    color: white;
+    padding: 15px 20px;
+    display: none;
+    border-radius: 0px 0px 8px 8px;
+}
+
+
+.accordion.active .accordion-body {
+    display: block;
+}
+
+.accordion.active .accordion-header {
+    background-color: black;
+    color: var(--goldenrod);
+    border-radius: 8px 8px 0px 0px;
+}
+
+.accordion.active .icon {
+    color: var(--goldenrod);
+}
+.accordion-header:hover {
+    background-color: black;
+    color: var(--goldenrod);
+    box-shadow: 0 0 25px 8px var(--goldenrod);
+}
+
+
+.accordion-header {
+    justify-content: center;
+    position: relative;     
+}
+
+.accordion-header .question {
+    font-size: 22px;        
+    text-align: center;
+}
+
+.accordion-header .icon {
+    position: absolute;
+    right: 20px;
+    font-size: 26px;
+}
+
+.accordion.active {
+    box-shadow: 
+        0 0 20px var(--goldenrod),
+        0 0 40px var(--goldenrod);
+}
+.accordion.active .accordion-header:hover {
+    box-shadow: none;
+}
+.accordion {
+    box-shadow: 0 0 18px 13px rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+}
+
+.accordion-body {
+    text-align: center;     
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
